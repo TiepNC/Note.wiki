@@ -21,3 +21,6 @@ if SettingManager.shared.isFirstTimeRunApp && SettingManager.shared.isAcceptedAd
 #### Set first screen
 #### Check update in App Store
 #### Config Track Event
+* TrackScreenView (Firebase Analytics), track event from a screen to a screen
+* TrackEvent 
+* TrackError

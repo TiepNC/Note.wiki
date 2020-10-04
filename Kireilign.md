@@ -51,6 +51,9 @@ AppsFlyerKey = STAGING_SECRET_KEY
 #### URLs.swift
 Hiện tại url được hard code rất nhiều chỗ, ta sẽ tạo base url, có thể kết hợp với xcconfig.
 
+#### Tạo các schemes để việc chuyển đổi môi trường dễ dàng hơn:
+<img width="233" alt="Screen Shot 2020-10-04 at 12 18 41 PM" src="https://user-images.githubusercontent.com/70741884/95007615-c56ca180-063b-11eb-8f23-cbf3d79e1540.png">
+
 # String, Localize
 Các string về message, title,... lúc thì bỏ vào StringApp.swift lúc thì hard code.
 Không thể tái sử dụng, cũng như khó chỉnh sửa.
@@ -136,3 +139,4 @@ Podfile: Có một vài thư việc trong podfile không dùng tới, khiến th
 
 # Learn:
 # Protocol extension for viewcontroller
+# Sử dụng codable để tự động

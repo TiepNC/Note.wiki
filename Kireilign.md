@@ -20,6 +20,7 @@ Nhưng trong file xib hiện tại là chọn màu. Nếu mà design thay đổi
 ### Hướng giải quyết:
 Từ XCode 9, iOS 11 Apple đã ra tính năng Color Assets.
 Khi sử dụng tính năng này, ở file xib ta có thể tạo color palette, và có thể dễ dàng tái sử dụng cũng như thay đổi.
+
 ![](https://miro.medium.com/max/536/1*rHme9SjcGYcVYWEoHCf5dw.png) 
 
 Link: [Color Assets](https://medium.com/@sandshell811/color-assets-xcassets-in-xcode-cc24b2834f89#:~:text=colour%20assets%20are%20introduced%20in,file%20of%20type%20Asset%20Catalog.&text=Now%20open%20this%20catalog%20and,specific%20colour%20from%20attributes%20inspector.)
@@ -137,6 +138,33 @@ Hiện tại đang di chuyển tất cả các enum vào file enum.swift.
 # Cocoapod:
 Podfile: Có một vài thư việc trong podfile không dùng tới, khiến thời gian compile lâu hơn 
 
-# Learn:
-# Protocol extension for viewcontroller
-# Sử dụng codable để tự động
+***
+
+# Những gì đã học được 🎉 🎉 🎉 :
+# Protocol extension for viewcontroller:
+Sử dụng Protocol extension để chia code gọn hơn, dễ dàng tái sử dụng. 
+``` 
+extension AlertViewController where Self: UIViewController {
+```
+# Codable:
+Sử Codable để tự động Encode và Decode json từ response trả về.
+
+# Analytics:
+Sử các analytics để thu thập và phân tích thông tin, hành động của người dùng. 
+Với dev dễ dàng hơn trong việc debug crash trên production.
+
+# Sử dụng DispatchGroup để đợi nhiều tác vụ hoàn thành.
+
+# Ưu tiên công việc:
+Sắp xếp độ ưu tiên của công việc để thực hiện trước và sau.
+Nếu đang làm nữa chừng một công việc nào đó, nhưng có một công việc quan trọng hơn, ưu tiên cao hơn như bug production..., thì phải ưu tiên công việc đó trước.
+
+# Ứng phó với việc đợi API:
+Chủ động hơn trong việc, không đợi api làm xong mới làm, trong lúc đó ta có thể mock api để có thể làm trước UI, và logic.
+
+# Ứng phó với deadline:
+Nếu không thể điều chỉnh hạn chót của công việc, mình sẽ linh động chọn cách làm nào phù hợp với thời gian nhất.
+
+# Hỏi chính là cách để học:
+Sau khi comform hỏi cách giải quyết cùng với team lead thì ngoài vấn đề đang gặp phải còn học thêm được nhiều trường hợp khác.
+...

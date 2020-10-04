@@ -58,7 +58,7 @@ Hiện tại url được hard code rất nhiều chỗ, ta sẽ tạo base url,
 # String, Localize
 Các string về message, title,... lúc thì bỏ vào StringApp.swift lúc thì hard code.
 Không thể tái sử dụng, cũng như khó chỉnh sửa.
-(Nếu mà khác hàng yêu cầu thêm làm đa ngôn ngữ thì mất rất nhiều thời gian)
+(Nếu mà khách hàng yêu cầu thêm làm đa ngôn ngữ thì mất rất nhiều thời gian)
 ``` swift
 titleLabel.space(value: 8, text: "予約情報の確認に\nご協力お願いいたします", font: UIFont(name: "NotoSansCJKjp-Bold", size: 18) ?? UIFont.boldSystemFont(ofSize: 18), color: UIColor.hex("#677780"))
 descriptionLabel.space(value: 8, text: "ご入力いただいたメールアドレスで\n複数の予約情報が見つかりました。\n以下より初診予約情報を選択して\n次へとお進みください。", font: UIFont(name: "NotoSansCJKjp-Regular", size: 14) ?? UIFont.systemFont(ofSize: 14), color: UIColor.hex("#555555"))

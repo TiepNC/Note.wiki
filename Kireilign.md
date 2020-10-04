@@ -167,4 +167,5 @@ Nếu không thể điều chỉnh hạn chót của công việc, mình sẽ li
 
 # Hỏi chính là cách để học:
 Sau khi comform hỏi cách giải quyết cùng với team lead thì ngoài vấn đề đang gặp phải còn học thêm được nhiều trường hợp khác.
-...
+
+# ...

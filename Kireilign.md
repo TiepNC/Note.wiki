@@ -65,6 +65,7 @@ descriptionLabel.space(value: 8, text: "ご入力いただいたメールアド�
 ```
 #### Attributed:
 Hiện tại ta đang sử dụng thẳng trong User Interface Builder (Xib), nếu làm đa ngôn ngữ thì việc sửa lại hết các attribute này tốn rất nhiều thời gian.
+
 ![Screen Shot 2020-10-04 at 11 39 19 AM](https://user-images.githubusercontent.com/70741884/95007121-445edb80-0636-11eb-8b08-3c1864c559d7.png)
 
 #### Hướng giải quyết:

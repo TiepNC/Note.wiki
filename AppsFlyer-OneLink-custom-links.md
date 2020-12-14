@@ -62,6 +62,9 @@ Example setup for Production app: {url-scheme}://list_message -> kireilign://lis
 ![Screen Shot 2020-12-14 at 11 11 02 AM](https://user-images.githubusercontent.com/70741884/102039699-316a4380-3dfd-11eb-8df5-c9f0b294dda9.png)
 
 Step 5: Generate Link:
+
 Click generate Link in bottom
+
 Click Long URL and copy it(Importance: you must copy Long URL not short URL)
+
 ![Screen Shot 2020-12-14 at 11 14 06 AM](https://user-images.githubusercontent.com/70741884/102039915-cb31f080-3dfd-11eb-9b8b-d3e2d8a4b48a.png)

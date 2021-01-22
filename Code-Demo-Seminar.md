@@ -69,9 +69,13 @@ class UserDefaultsPopularMoviesStorage: PopularMoviesStorage {
     }
     
     func getResponse(page: Int, completion: @escaping (Result<MoviesResponseDTO?, Error>) -> Void) {
-        if let data = userDefaults.value(forKey: "popularMoviesPage\(page)") as? Data,
-           let moviesResponses = try? decoder.decode(MoviesResponseDTO.self, from: data) {
-            completion(.success(moviesResponses))
+        if let data = userDefaults.value(forKey: "popularMoviesPage\(page)") as? Data {
+            do {
+                let moviesResponses = try decoder.decode(MoviesResponseDTO.self, from: data)
+                completion(.success(moviesResponses))
+            } catch {
+                completion(.failure(error))
+            }
         } else {
             completion(.success(nil))
         }

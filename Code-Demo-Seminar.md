@@ -57,6 +57,33 @@ class MemoryPopularMoviesStorage: PopularMoviesStorage {
         moviesResponses.append(moviesPage)
     }
 }
+
+class UserDefaultsPopularMoviesStorage: PopularMoviesStorage {
+    
+    private var userDefaults: UserDefaults
+    private let decoder = JSONDecoder()
+    private let encoder = JSONEncoder()
+    
+    init(userDefaults: UserDefaults = UserDefaults.standard) {
+        self.userDefaults = userDefaults
+    }
+    
+    func getResponse(page: Int, completion: @escaping (Result<MoviesResponseDTO?, Error>) -> Void) {
+        if let data = userDefaults.value(forKey: "popularMoviesPage\(page)") as? Data,
+           let moviesResponses = try? decoder.decode(MoviesResponseDTO.self, from: data) {
+            completion(.success(moviesResponses))
+        } else {
+            completion(.success(nil))
+        }
+    }
+    
+    func save(moviesPage: MoviesResponseDTO) {
+        if let encoded = try? encoder.encode(moviesPage) {
+            userDefaults.set(encoded, forKey: "popularMoviesPage\(moviesPage.page)")
+        }
+    }
+}
+
 ```
 
 ``` swift
